@@ -590,6 +590,25 @@ body.nav-active { overflow: hidden; }
 
 .topbar { display: none; }
 
+.opening-announcement {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  background-color: var(--gold-crayola);
+  color: var(--smoky-black-1);
+  font-size: 1.4rem;
+  font-weight: var(--weight-bold);
+  line-height: 22px;
+  text-align: center;
+  transition: transform var(--transition-1);
+}
+
+.opening-announcement.is-hidden { transform: translateY(-100%); }
+
 
 
 
@@ -602,7 +621,7 @@ body.nav-active { overflow: hidden; }
 
 .header {
   position: fixed;
-  top: 0;
+  top: 42px;
   left: 0;
   width: 100%;
   background-color: transparent;
@@ -613,6 +632,7 @@ body.nav-active { overflow: hidden; }
 }
 
 .header.active {
+  top: 0;
   padding-block: 20px;
   background-color: var(--eerie-black-4);
   border-color: var(--black-alpha-15);
@@ -1618,7 +1638,7 @@ textarea.input-field {
   .topbar {
     display: block;
     position: fixed;
-    top: 0;
+    top: 42px;
     left: 0;
     width: 100%;
     padding-block: 10px;
@@ -1659,7 +1679,7 @@ textarea.input-field {
    * HEADER
    */
 
-  .header { top: 51px; }
+  .header { top: 93px; }
 
   .header.active { top: 0; }
 

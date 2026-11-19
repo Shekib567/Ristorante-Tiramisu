@@ -58,6 +58,7 @@ addEventOnElements(navbar.querySelectorAll(".navbar-link"), "click", closeNavbar
 
 const header = document.querySelector("[data-header]");
 const backTopBtn = document.querySelector("[data-back-top-btn]");
+const openingAnnouncement = document.querySelector("[data-opening-announcement]");
 
 let lastScrollPos = 0;
 
@@ -73,6 +74,8 @@ const hideHeader = function () {
 }
 
 window.addEventListener("scroll", function () {
+  openingAnnouncement.classList.toggle("is-hidden", window.scrollY >= 50);
+
   if (window.scrollY >= 50) {
     header.classList.add("active");
     backTopBtn.classList.add("active");
